@@ -1,0 +1,13 @@
+{
+  "name": "tp-microservices",
+  "version": "1.0.0",
+  "description": "TP Architecture Microservices",
+  "scripts": {
+    "dev:gateway": "cd api-gateway && npm run dev",
+    "dev:user": "cd user-service && npm run dev",
+    "dev:post": "cd post-service && npm run dev",
+    "dev:all": "npm run dev:gateway & npm run dev:user & npm run dev:post"
+  },
+  "keywords": ["microservices", "nodejs", "mongodb"],
+  "author": "zenvour"
+}
